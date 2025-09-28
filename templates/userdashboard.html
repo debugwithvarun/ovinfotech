@@ -1,0 +1,66 @@
+{%extends 'layout.html'%}
+{%block title%}OVinfotech - Userdashboard{%endblock%}
+
+{%block main%}
+<main>
+    <div class="data">
+        <div class="figure" id="blue">
+            <div class="detail">
+                Total Device
+            </div>
+            <div class="amount">
+                {{total_device}}
+            </div>
+        </div>
+        <div class="figure" id="purple">
+            <div class="detail">
+                Total Port
+            </div>
+            <div class="amount">
+                {{total_port}}
+            </div>
+        </div>
+        <div class="figure" id="pink">
+            <div class="detail">
+                Total Active Port
+            </div>
+            <div class="amount">
+                {{total_active}}
+            </div>
+        </div>
+        <div class="figure" id="green">
+            <div class="detail">
+                Total Switch On
+            </div>
+            <div class="amount">
+                {{total_on}}
+            </div>
+        </div>
+    </div>
+    <div class="deviceview">
+        <div class="deviceviewhead">
+            <span class="pink">
+                OUR DEVICE
+            </span>
+        </div>
+        <div class="dccontainer">
+            <div class="deviceviewcontent">
+                {%for iot in device%} 
+                {%set path=iot.logopath|string() %}
+
+                <div class="devicecard">
+                    
+                    <div class="devicelogo">
+                        <a href="portboard/{{iot.email}}/{{iot.devicename}}/{{iot.api}}"><img  src="{{ url_for('static',filename=path) }}" alt="logo"></a>
+                    </div>
+                    <div class="api">{{iot.api}}</div>
+                    <a href="portboard/{{iot.email}}/{{iot.devicename}}/{{iot.api}}" class="devicename"><div class="devicename"> {{iot.devicename}}</a>
+                    </div>
+                </div>
+                {%endfor%}
+
+            </div>
+        </div>
+    </div>
+</main>
+{%endblock%}

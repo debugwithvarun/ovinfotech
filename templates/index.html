@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVinfotech</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css')}}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="container">
+                <div class="left">
+                    <h1 class="blue">OV</h1>
+                    <h1 class="pink">infotech</h1>
+                </div>
+
+                <input type="checkbox" name="nav_check" id="nav_check" hidden>
+
+                <div class="right">
+
+                    <ul class="res_nav">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/">About</a></li>
+                        <li><a href="/userdashboard">Our-Website</a></li>
+                        <li><a href="/">Project</a></li>
+                        <li><a href="/">Contact Us</a></li>
+                    </ul>
+                </div>
+                <label for="nav_check" class="hamburger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </label>
+
+
+
+            </div>
+        </nav>
+
+        <div class="banner">
+            <div class="banner_box">
+                <div class="text_contain">
+
+                    <div class="banner_text">
+                        <div class="row1">
+                            <h1 class="blue" style="display: flex; gap:10px;">How To <p class="pink">Level Up</p>
+                            </h1>
+
+                        </div>
+                        <div class="row1">
+                            <h1 class="blue">Your Business</h1>
+                        </div>
+                        <div class="row1 black_font marginrow">
+                            <p>Creating beautiful digital Products engineered to drive <br>
+                                growth for the world’s brands.</p>
+                        </div>
+                        <DIV class="row1 marginrow">
+                            <button class="button1">How we work</button>
+                            <button class="button2">Let's talk -></button>
+                        </DIV>
+                    </div>
+                </div>
+                <div class="banner_image" id="first" style="margin-bottom: 25px;">
+                    <img src="{{ url_for('static',filename='img/banner.jpg') }}" alt="banner image">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="main_content">
+            <div class="main_heading">
+                <h1 class="blue"><span>Our Projects</span></h1>
+            </div>
+            <div class="row_main">
+                <div class="row_main_text">
+                    <div class="project_heading">
+                        <h2>We help design <br> a ecommerce business shop</h2>
+                    </div>
+                    <div class="project_detail">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloribus debitis excepturi
+                            exercitationem omnis a ratione tempore dolor quidem, possimus, accusamus eligendi, nostrum
+                            reprehenderit optio ab. Rem harum cupiditate nam inventore adipisci architecto ea sed
+                            similique quisquam at expedita, unde quo.</p>
+                    </div>
+                </div>
+                <div class="row_main_image">
+                    <img src="{{ url_for('static',filename='img/ecommerce.svg') }}" alt="">
+                </div>
+            </div>
+            <div class="row_main">
+                <div class="row_main_image">
+                    <img src="{{ url_for('static',filename='img/finance.svg') }}" alt="">
+                </div>
+                <div class="row_main_text flex_end">
+                    <div class="project_heading">
+                        <h2>We help to design <br> invesment funds website.</h2>
+                    </div>
+                    <div class="project_detail ">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloribus debitis excepturi
+                            exercitationem omnis a ratione tempore dolor quidem, possimus, accusamus eligendi, nostrum
+                            reprehenderit optio ab. Rem harum cupiditate nam inventore adipisci architecto ea sed
+                            similique quisquam at expedita, unde quo.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row_main">
+                <div class="row_main_text">
+                    <div class="project_heading">
+                        <h2>We help design <br> A Education Website</h2>
+                    </div>
+                    <div class="project_detail">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloribus debitis excepturi
+                            exercitationem omnis a ratione tempore dolor quidem, possimus, accusamus eligendi, nostrum
+                            reprehenderit optio ab. Rem harum cupiditate nam inventore adipisci architecto ea sed
+                            similique quisquam at expedita, unde quo.</p>
+                    </div>
+                </div>
+                <div class="row_main_image">
+                    <img src="{{ url_for('static',filename='img/education.jpg') }}" alt="">
+                </div>
+            </div>
+            <div class="row_main">
+                <div class="row_main_image">
+                    <img src="{{ url_for('static',filename='img/homeauto.jpg') }}" alt="">
+                </div>
+                <div class="row_main_text flex_end">
+                    <div class="project_heading">
+                        <h2>We design <br> A Home automation website</h2>
+                    </div>
+                    <div class="project_detail ">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloribus debitis excepturi
+                            exercitationem omnis a ratione tempore dolor quidem, possimus, accusamus eligendi, nostrum
+                            reprehenderit optio ab. Rem harum cupiditate nam inventore adipisci architecto ea sed
+                            similique quisquam at expedita, unde quo.</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- service name -->
+            <div class="main_heading">
+                <h1 class="blue"><span>Service We Offer</span></h1>
+            </div>
+
+
+            <div class="service_container">
+
+
+                
+                <div class="service">
+                    <div class="image">
+                        <img src="{{ url_for('static',filename='img/web.png') }}" alt="web">
+                    </div>
+                    <div class="servicename">
+                        <h3 class="blue">Web Development</h3>
+                    </div>
+                    <div class="servicedetail">
+                        <p >Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestie in malesuada eget fames purus ligula luctus tellus. Habitant condimentum sit gravida praesent. </p>
+                    </div>
+                    <div class="button">
+                        <button>Learn more</button>
+                    </div>
+                </div>
+
+
+                <div class="service">
+                    <div class="image">
+                        <img src="{{ url_for('static',filename='img/mobile.png') }}" alt="mobile">
+                    </div>
+                    <div class="servicename">
+                        <h3 class="blue">Andriod Development</h3>
+                    </div>
+                    <div class="servicedetail">
+                        <p >Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestie in malesuada eget fames purus ligula luctus tellus. Habitant condimentum sit gravida praesent. </p>
+                    </div>
+                    <div class="button">
+                        <button>Learn more</button>
+                    </div>
+                </div>
+
+
+                <div class="service">
+                    <div class="image">
+                        <img src="{{ url_for('static',filename='img/product.png') }}" alt="product">
+                    </div>
+                    <div class="servicename">
+                        <h3 class="blue">Product Design</h3>
+                    </div>
+                    <div class="servicedetail">
+                        <p >Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestie in malesuada eget fames purus ligula luctus tellus. Habitant condimentum sit gravida praesent. </p>
+                    </div>
+                    <div class="button">
+                        <button>Learn more</button>
+                    </div>
+                </div>
+
+
+
+            </div>
+            <div class="service_container">
+
+
+                
+                <div class="service">
+                    <div class="image">
+                        <img src="{{ url_for('static',filename='img/uiux.png') }}" alt="uiux">
+                    </div>
+                    <div class="servicename">
+                        <h3 class="blue">UI/UX Design</h3>
+                    </div>
+                    <div class="servicedetail">
+                        <p >Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestie in malesuada eget fames purus ligula luctus tellus. Habitant condimentum sit gravida praesent. </p>
+                    </div>
+                    <div class="button">
+                        <button>Learn more</button>
+                    </div>
+                </div>
+
+
+                <div class="service">
+                    <div class="image">
+                        <img src="{{ url_for('static',filename='img/seo.png') }}" alt="seo">
+                    </div>
+                    <div class="servicename">
+                        <h3 class="blue">SEO</h3>
+                    </div>
+                    <div class="servicedetail">
+                        <p >Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestie in malesuada eget fames purus ligula luctus tellus. Habitant condimentum sit gravida praesent. </p>
+                    </div>
+                    <div class="button">
+                        <button>Learn more</button>
+                    </div>
+                </div>
+
+
+                <div class="service">
+                    <div class="image">
+                        <img src="{{ url_for('static',filename='img/software.png') }}" alt="software">
+                    </div>
+                    <div class="servicename">
+                        <h3 class="blue">Software Development</h3>
+                    </div>
+                    <div class="servicedetail">
+                        <p >Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestie in malesuada eget fames purus ligula luctus tellus. Habitant condimentum sit gravida praesent. </p>
+                    </div>
+                    <div class="button">
+                        <button>Learn more</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="business">
+                <div class="main_heading">
+                    <h1 class="blue"><span>Start your business now !!!</span></h1>
+                </div>
+                <div class="image">
+                    <img src="{{ url_for('static',filename='img/business.png') }}" alt="Business">
+                </div>
+                <div class="button">
+                    <button>Let's Talk -></button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="left1">
+                <h3><pre>OVinfotech <Span>| Copyright © 2024 Ovinfotech.com</Span></pre></h3>
+            </div>
+            <div class="right1">
+                <ul>
+                    <li><a href="https://www.instagram.com/chauhan.varunn/"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="https://www.facebook.com/profile.php?id=100066488883268"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/varun-chauhan-a60995250/"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    <li><a href="https://www.youtube.com/@ovinfotech"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

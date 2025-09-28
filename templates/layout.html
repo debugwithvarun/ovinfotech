@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/userstyle.css') }}">
+    <title>{%block title%}{%endblock%}</title>
+</head>
+<body>
+<header>
+    <nav>
+        {%set path=logo|string() %}
+        <div class="navbar">
+            <div class="brandname">
+                <span class="blue">OV</span>
+                <span class="pink">infotech</span>
+            </div>
+            <div class="profilepic">
+                <span class="pink">{{name}}</span>
+                <img src="{{ url_for('static',filename=logo) }}" alt="profile">
+            </div>
+        </div>
+    </nav>
+    <input type="checkbox" name="nav_check" id="nav_check" hidden>
+    <label for="nav_check" class="newsidebar">
+        <div></div>
+        <div></div>
+        <div></div>
+    </label>
+    <div class="sidebar">
+        <div class="sidebaritem" id="gap">
+            <span></span>
+            <a href="/userdashboard">Dashboard</a>
+        </div>
+        <div class="sidebaritem">
+            <span></span>
+            <a href="/profile">Profile</a>
+        </div>
+        <div class="sidebaritem">
+            <span></span>
+            <a href="/verification">Verify</a>
+        </div>
+        <div class="sidebaritem">
+            <span></span>
+            <a href="/configure">Device configure</a>
+        </div>
+        <div class="sidebaritem">
+            <span></span>
+            <a href="/adddevice">Add Device</a>
+        </div>
+        <div class="sidebaritem">
+            <span></span>
+            <a href="/deletedevice">Delete Device</a>
+        </div>
+        <div class="sidebaritem">
+            <span></span>
+            <a href="/updatedevice">Update Device</a>
+        </div>
+        <div class="sidebaritem logout">
+            <span></span>
+            <a href="/signout">Signout</a>
+        </div>
+    </div>
+</header>   
+
+{%block main%}
+
+{%endblock%}
+    
+</body>
+</html>

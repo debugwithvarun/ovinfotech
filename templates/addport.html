@@ -1,0 +1,97 @@
+{%extends 'layout.html'%}
+{%block title%}OVinfotech - ADD PORT{%endblock%}
+
+{%block main%} 
+<main>
+    <div class="data">
+        <div class="figure" id="blue">
+            <div class="detail">
+                Total Port
+            </div>
+            <div class="amount">
+                16
+            </div>
+        </div>
+        <div class="figure" id="purple">
+            <div class="detail">
+                Port left
+            </div>
+            <div class="amount">
+                {{left}}
+            </div>
+        </div>
+    </div>
+    
+    <div class="deviceview">
+        <div class="deviceviewhead">
+            <span class="pink">
+                ADD PORT
+            </span>
+        </div>
+        
+        <div class="deviceform">
+            <form action="/addport/{{email}}/{{dname}}/{{api}}" method="post">
+                
+                <div>
+                    <label for="port">PORT NAME</label>
+                </div> 
+                <div>
+                    <input type="text" name="portname" placeholder="Port name">
+                </div>
+                
+                <div>
+                    <label for="port">PORT NO</label>
+                </div> 
+                <div>
+                    <select name="portno">
+                        <option value="23">1</option>
+                        <option value="22">2</option>
+                        <option value="21">3</option>
+                        <option value="19">4</option>
+                        <option value="18">5</option>
+                        <option value="5">6</option>
+                        <option value="4">7</option>
+                        <option value="15">8</option>
+                        <option value="32">9</option>
+                        <option value="33">10</option>
+                        <option value="25">11</option>
+                        <option value="26">12</option>
+                        <option value="27">13</option>
+                        <option value="14">14</option>
+                        <option value="12">15</option>
+                        <option value="13">16</option>
+
+                  </select>
+                    <br>
+                    <p class="red">{{msg}}</p>
+                </div>
+                
+                
+                <div>
+                    <label for="type">CATEGORY</label>
+                </div> 
+                <div>
+                    <select name="porttype">
+                        <option value="portlogo/ac.png">Air Conditioner</option>
+                        <option value="portlogo/bulb.png">BULB</option>
+                        <option value="portlogo/fan.png">FAN</option>
+                        <option value="portlogo/cooler.png">COOLER</option>
+                        <option value="portlogo/tv.png">TELEVISION</option>
+                  </select>
+                  
+                </div>
+                
+                
+                
+                
+                <div class="addbutton">
+                    <button type="submit">Submit</button>
+                </div>
+                
+            </form>
+        </div>
+        
+    </div>
+    
+</main>
+{%endblock%}

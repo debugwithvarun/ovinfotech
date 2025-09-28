@@ -1,0 +1,48 @@
+{%extends 'layout.html'%}
+{%block title%}OVinfotech - verification{%endblock%}
+{%block main%} 
+
+<main>
+
+{%if check==0%}
+<div class="deviceview">
+    <div class="deviceviewhead">
+        <span class="pink">
+            VERIFICATION
+        </span>
+    </div>
+
+    <div class="deviceform">
+        <form action="/verification" method="post" >
+
+            <div>
+                <label for="otp">OTP</label>
+            </div> 
+            <div>
+                <input type="text" name="otp" placeholder="Username">
+                <br>
+                <p class="red">{{msg}}</p>
+            </div>
+            <div class="addbutton">
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+{%endif%}
+{%if check==1%}
+<div class="deviceview">
+    <div class="deviceviewhead">
+        <span class="pink">
+            You Are Verified User
+        </span>
+    </div>
+</div>
+{%endif%}
+
+
+</main>
+    
+{%endblock%}

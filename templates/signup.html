@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login - OVAutomation</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/loginstyle.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="login_box signup_box">
+            <div class="image">
+                <img src="{{ url_for('static',filename='img/iot.avif') }}" alt="">
+            </div>
+            <div class="form">
+                <div class="title">
+                    <span class="blue">Sign</span>
+                    <span class="pink">Up</span>
+                </div>
+                <div class="loginform">
+                    <form action="/signup" method="post" enctype="multipart/form-data">
+                        <div class="heading">
+                            Full Name
+                        </div>
+                        <div class="email">
+                            <input type="text" placeholder="firstname lastname" name="name">
+                        </div>
+                        <div class="heading">
+                            Date of Birth
+                        </div>
+                        <div class="email">
+                            <input type="date" name="dob">
+                        </div>
+                        <div class="heading">
+                            <label for="name">AVATAR</label>
+                        </div> 
+                        <div class="email">
+                           
+                            <input type="file"  name="logo" accept="image/png, image/jpeg" />
+                        </div>
+            
+                        <div class="heading">
+                            Email
+                        </div>
+                        <div class="email">
+                            <input type="email" name="email" placeholder="xyz@email.com">
+                            <br>
+                            <p class="red">{{msg}}</p>
+                        </div>
+                        <div class="heading">
+                            Password
+                        </div>
+                        <div class="email">
+                            <input type="password" name="password" placeholder="password">
+                        </div>
+
+                        <div class="button">
+                            <button type="submit">Sign Up</button>
+                        </div>
+
+                        <div class="signup">
+                            <span>Already have an acount? <a href=".login">sign in</a></span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

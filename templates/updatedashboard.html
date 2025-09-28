@@ -1,0 +1,36 @@
+{%extends 'layout.html'%}
+{%block title%}OVinfotech - Device Update{%endblock%}
+
+{%block main%}
+<main>
+
+    <div class="deviceview">
+        <div class="deviceviewhead">
+            <span class="pink">
+                OUR DEVICE
+            </span>
+        </div>
+        <div class="dccontainer">
+            <div class="deviceviewcontent">
+
+           
+                {%for iot in device%} 
+                {%set path=iot.logopath|string() %}
+
+                <div class="devicecard">
+                    
+                    <div class="devicelogo">
+                        <img  src="{{ url_for('static',filename=path) }}" alt="logo">
+                    </div>
+                    <div class="devicename"> {{iot.devicename}}
+                    </div>
+                    <div class="devicebutton"><a href="/update/{{iot.email}}/{{iot.devicename}}/{{iot.api}}">Update</a>
+                    </div>
+                </div>
+                {%endfor%}
+
+            </div>
+        </div>
+    </div>
+</main>
+{%endblock%}

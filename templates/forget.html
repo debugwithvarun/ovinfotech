@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forget - OVAutomation</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/loginstyle.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="login_box">
+            <div class="image">
+                <img src="{{ url_for('static',filename='img/iot.avif') }}" alt="">
+            </div>
+            <div class="form">
+                <div class="title">
+                    <span class="blue">For</span>
+                    <span class="pink">get</span>
+                </div>
+                <div class="loginform">
+                    <marquee behavior="" direction=""><span class="pink" style="font-size:14px">check spam in email if not get email.</span></marquee>
+                    <form action="/forget" method="post">
+                        <div class="heading">
+                            Email
+                        </div>
+                        <div class="email">
+                            <input type="email" name="email" placeholder="xyz@email.com">
+                        </div>
+               
+                        <div class="button">
+                            <button type="submit">Get password</button>
+                        </div>
+
+                        <div class="signup">
+                            <span>Don’t have an acount? <a href="/signup">sign up</a></span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

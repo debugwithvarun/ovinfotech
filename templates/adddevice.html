@@ -1,0 +1,55 @@
+{%extends 'layout.html'%}
+{%block title%}OVinfotech - Add device{%endblock%}
+
+{%block main%}
+<main>
+    
+    
+    <div class="deviceview">
+        <div class="deviceviewhead">
+            <span class="pink">
+                ADD DEVICE
+            </span>
+        </div>
+        
+        <div class="deviceform">
+            <form action="/adddevice" method="post" enctype="multipart/form-data">
+                
+                <div>
+                    <label for="name">Device name</label>
+                    
+                </div> 
+                <div>
+                    <input type="text" name="devicename" placeholder="Device name">
+                    <br>
+                    <p class="red">{{msg}}</p>
+                </div>
+                
+                
+                <!-- <div>
+                    <label for="api">API KEY</label>
+                </div> 
+                <div>
+                    <input type="text" name="apikey" placeholder="Enter API KEY">
+                </div> -->
+                
+                <div>
+                    <label for="name">LOGO</label>
+                </div> 
+                <div>
+                    
+                    <input type="file"  name="logo" accept="image/png, image/jpeg" />
+                </div>
+                
+                <div class="addbutton">
+                    <button type="submit">Submit</button>
+                </div>
+                
+            </form>
+        </div>
+        
+    </div>
+    
+</main>
+
+{%endblock%}

@@ -1,0 +1,44 @@
+{%extends 'layout.html'%}
+{%block title%}OVinfotech - PORT{%endblock%}
+
+{%block main%}
+<main>
+    <div class="deviceview">
+        <div class="deviceviewhead">
+            <span class="pink">
+                {{dname}}
+            </span>
+        </div>
+        <div class="dccontainer">
+            <div class="deviceviewcontent">
+                {%for port in ports%}
+                {%set path=port.porttype|string() %}
+                <div class="portcard">
+                    <div class="portlogo">
+                        <img src="{{ url_for('static',filename=path) }}" alt="">
+                    </div>
+                    <div class="area">
+                        {{port.devicename}}
+                    </div>
+                    <br>
+                    <div class="area">
+                        <h3>{{port.portname}}</h3>
+                    </div>
+                    <br>
+                    <div class="portbutton">
+                        {%if port.portvalue=="1"%}
+                        <a href="/toggle/{{port.email}}/{{port.devicename}}/{{port.api}}/{{port.portno}}/0" class="on">ON</a>
+                        {%endif%}
+                        {%if port.portvalue=="0"%}
+                        <a href="/toggle/{{port.email}}/{{port.devicename}}/{{port.api}}/{{port.portno}}/1" class="off">OFF</a>
+                        {%endif%}
+
+                    </div>
+                </div>
+                {%endfor%}
+            </div>
+        </div>
+    </div>
+
+</main>
+{%endblock%}

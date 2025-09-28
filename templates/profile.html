@@ -1,0 +1,54 @@
+{%extends 'layout.html'%}
+{%block title%}OVinfotech - Profile{%endblock%}
+{%block main%} 
+
+<main>
+
+
+<div class="deviceview">
+    <div class="deviceviewhead">
+        <span class="pink">
+            PROFILE
+        </span>
+    </div>
+
+    <div class="deviceform">
+        <form action="/profile" method="post" enctype="multipart/form-data">
+
+            <div>
+                <label for="name">username</label>
+            </div> 
+            <div>
+                <input type="text" name="username" placeholder="Username">
+            </div>
+            
+
+            <div>
+                <label for="name">password</label>
+            </div> 
+            <div>
+                <input type="password" name="password" placeholder="Password">
+            </div>
+            
+
+
+            <div>
+                <label for="name">AVATAR</label>
+            </div> 
+            <div>
+               
+                <input type="file"  name="logo" accept="image/png, image/jpeg" />
+            </div>
+
+            <div class="addbutton">
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+    
+</main>
+    
+{%endblock%}
